@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="المركز العربي للدراسات القانونية والقضائية — خبرة القضاء لخدمة العدالة">
 <title>المركز العربي للدراسات القانونية والقضائية</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Markazi+Text:wght@500;600&display=swap">
 <style>
-:root{--navy:#10263f;--navy2:#1b3a58;--gold:#c5a15a;--gold-ink:#7a5c1f;--sand:#e0c88e;--ink:#1f2f40;--muted:#55657a;--line:#d5dce3;--soft:#f2f5f7;--display:"Markazi Text","Traditional Arabic",Tahoma,serif}
+@font-face{font-family:"Hayyakum Allah";font-weight:400;font-display:swap;src:url(fonts/HayyakumAllah-Regular.ttf) format("truetype")}
+@font-face{font-family:"Hayyakum Allah";font-weight:500;font-display:swap;src:url(fonts/HayyakumAllah-Medium.ttf) format("truetype")}
+@font-face{font-family:"Hayyakum Allah";font-weight:700;font-display:swap;src:url(fonts/HayyakumAllah-Bold.ttf) format("truetype")}
+:root{--navy:#10263f;--navy2:#1b3a58;--gold:#c5a15a;--gold-ink:#7a5c1f;--sand:#e0c88e;--ink:#1f2f40;--muted:#55657a;--line:#d5dce3;--soft:#f2f5f7;--display:"Hayyakum Allah",Tahoma,Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;font-family:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;font-size:16px;line-height:1.85;color:var(--ink);background:#fff}
+body{margin:0;font-family:"Hayyakum Allah",Tahoma,Arial,sans-serif;font-size:16px;line-height:1.85;color:var(--ink);background:#fff}
 a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--navy);line-height:1.25;margin:0}
@@ -20,16 +20,16 @@ p{margin:0}
 .wrap{width:min(1120px,90%);margin:auto}
 header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff24}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:12px 28px;padding:12px 0}
-.brand{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.3}
-.brand small{display:block;font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:400;font-size:12.5px;color:var(--sand)}
+.brand{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.4}
+.brand small{display:block;font-family:"Hayyakum Allah",Tahoma,sans-serif;font-weight:400;font-size:12.5px;color:var(--sand)}
 nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px}
 nav a{padding:6px 0}nav a:hover{color:var(--sand)}
 .hero{background:var(--navy);color:#fff;padding:76px 0}
 .hero-inner{display:grid;grid-template-columns:1fr 320px;gap:72px;align-items:center}
 .eyebrow{color:var(--sand);font-size:16px}
-.hero h1{color:#fff;font-size:clamp(40px,5.6vw,68px);line-height:1.1;margin:10px 0 14px}
+.hero h1{color:#fff;font-size:clamp(36px,4.9vw,60px);line-height:1.25;margin:10px 0 14px}
 .hero h1 span{display:block}
-.slogan{font-family:var(--display);font-weight:500;font-size:27px;line-height:1.4;color:var(--sand);margin-bottom:18px}
+.slogan{font-family:var(--display);font-weight:500;font-size:24px;line-height:1.4;color:var(--sand);margin-bottom:18px}
 .lead{max-width:54ch;font-size:17px;color:#dfe7ee}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .founder{background:var(--navy2);border-top:4px solid var(--gold);text-align:center;padding:28px 24px}
@@ -38,7 +38,7 @@ nav a{padding:6px 0}nav a:hover{color:var(--sand)}
 .justice-mark{width:120px;height:120px;display:block;margin:0 auto 14px}
 .founder-photo:not([hidden])+.justice-mark{display:none}
 .founder span{display:block;color:var(--sand)}
-.founder strong{display:block;font-family:var(--display);font-weight:600;font-size:30px;line-height:1.3}
+.founder strong{display:block;font-family:var(--display);font-weight:600;font-size:26px;line-height:1.4}
 .founder div,.section-head p{text-wrap:balance}
 .founder div{font-size:15px;line-height:1.75;color:#dfe7ee;margin-top:8px}
 .btn{display:inline-block;padding:11px 24px;border:1px solid transparent;border-radius:4px;font-weight:700;text-align:center}
@@ -48,29 +48,29 @@ nav a{padding:6px 0}nav a:hover{color:var(--sand)}
 section{padding:72px 0}
 section:not(.hero)>.wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:0 64px;align-items:start}
 .section-head{grid-row:1/span 2}
-.section-head h2{font-size:40px;margin-bottom:8px}
+.section-head h2{font-size:33px;margin-bottom:8px}
 .section-head p{color:var(--muted);font-size:15.5px;line-height:1.75}
 .soft{background:var(--soft)}
-.panel h3{font-size:26px;margin:28px 0 6px}.panel h3:first-child{margin-top:0}
+.panel h3{font-size:22px;margin:28px 0 6px}.panel h3:first-child{margin-top:0}
 .panel p+p{margin-top:10px}
 .facts{margin-top:36px;border-top:2px solid var(--gold)}
 .fact{display:grid;grid-template-columns:250px 1fr;gap:4px 24px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
 .fact br{display:none}
-.fact strong{font-family:var(--display);font-weight:600;font-size:25px;line-height:1.3;color:var(--navy)}
+.fact strong{font-family:var(--display);font-weight:600;font-size:20px;line-height:1.4;color:var(--navy)}
 .services{border-top:2px solid var(--gold)}
 .service{display:grid;grid-template-columns:250px 1fr auto;gap:4px 24px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
-.service h3{font-size:24px}
+.service h3{font-size:20px;line-height:1.4}
 .service p{color:var(--muted);font-size:15.5px;line-height:1.75}
 .row-link{color:var(--gold-ink);font-weight:700;font-size:15px;white-space:nowrap;padding:6px 0;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:7px}
 .row-link:hover{color:var(--navy)}
 .library-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;border-top:2px solid var(--gold)}
 .library-item{padding:18px 0;border-bottom:1px solid var(--line)}
-.library-item h3{font-size:24px;margin-bottom:2px}
+.library-item h3{font-size:20px;margin-bottom:2px}
 .library-item p{color:var(--muted);font-size:15.5px}
 .form-note{font-size:14px;line-height:1.8;color:var(--muted)}
 .library-grid+.form-note{grid-column:2;margin-top:18px}
 .contact-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:40px;align-items:start}
-.contact-card h3{font-size:26px;margin-bottom:14px}
+.contact-card h3{font-size:22px;margin-bottom:14px}
 #request .contact-card:first-child{background:#fff;border:1px solid var(--line);border-radius:4px;padding:28px}
 #request .contact-card:last-child{padding-top:28px}
 #request .contact-card:last-child p{margin-top:16px}
@@ -89,16 +89,16 @@ form .btn{padding-inline:10px}
 .contact-link{display:block;direction:ltr;text-align:right;font-weight:700;font-size:18px;color:var(--navy);margin-bottom:12px;overflow-wrap:anywhere}
 .contact-link:hover{text-decoration:underline}
 footer{background:var(--navy);color:#dfe7ee;padding:32px 0;font-size:14.5px;text-align:center}
-footer strong{font-family:var(--display);font-weight:600;font-size:21px;color:var(--sand)}
+footer strong{font-family:var(--display);font-weight:600;font-size:19px;color:var(--sand)}
 @media(max-width:960px){
 section:not(.hero)>.wrap{display:block}.section-head{margin-bottom:28px}
 .hero-inner{grid-template-columns:1fr 270px;gap:40px}
 .nav{flex-direction:column;align-items:flex-start}
 header{position:static}html{scroll-padding-top:16px}}
 @media(max-width:700px){
-section{padding:52px 0}.hero{padding:44px 0 52px}.section-head h2{font-size:36px}
+section{padding:52px 0}.hero{padding:44px 0 52px}.section-head h2{font-size:30px}.hero h1{font-size:min(36px,9.2vw)}
 .hero-inner,.contact-grid,#contact .contact-grid,.library-grid{grid-template-columns:minmax(0,1fr)}
-nav{gap:0 11px;font-size:13.5px}.slogan{font-size:24px}.actions .btn{flex:1 1 150px;padding-inline:12px}
+nav{gap:0 11px;font-size:13.5px}.slogan{font-size:21px}.actions .btn{flex:1 1 150px;padding-inline:12px}
 .fact,.service{grid-template-columns:1fr}.fact{padding:11px 0}.row-link{justify-self:start}
 #request .contact-card:first-child{padding:20px 16px}#request .contact-card:last-child{padding-top:0}}
 @media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}}
